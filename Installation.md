@@ -1,4 +1,4 @@
-### This installation tutorial applies to all minigame plugins based on MinigamesAPI
+**This installation tutorial applies to all minigame plugins based on MinigamesAPI**
 
 **If you encounter any problems during installation or you don't know how to do something create a ticket on my discord server: http://discord.gg/AQhUVfm**
 ***

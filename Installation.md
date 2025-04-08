@@ -5,7 +5,7 @@
 
 
 # Spigot installation
-### If you want to use the plugin only on one server follow these steps:
+#### If you want to use the plugin only on one server follow these steps:
 1. Put downloaded plugin in your server's plugins folder and start the server.
 2. Edit your config file (and optionally messages file) as you want and restart the server. If you don't know what each config section is for, the comments (lines started by `#`) will help you (if you don't have them check `Config explanation` wiki page).
 3. And you are done! You can start creating your arenas now!

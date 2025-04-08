@@ -1,4 +1,4 @@
-# All config files explained
+**All config files explained**
 
 ## Where to get explanations
 If any of your config files do not contain comments (lines starting with `#`) you can find the original file (with comments) by in the plugin .jar file (open it using WinRar or 7zip).
